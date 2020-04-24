@@ -1,0 +1,1 @@
+For testing purposes after `composer install`, you must `cp .env.example .env` and modify `.env` file with your credentials. 
