@@ -10,12 +10,6 @@ Or add package to your composer.json file , and run `composer install`.
 "afbora/iyzipay-laravel": "^1.0"
 ```
 
-Add service provider to your `providers` array in `config/app.php` file.
-
-```php
-Afbora\IyzipayLaravel\IyzipayLaravelServiceProvider::class
-```
-
 ## Config
 To publish the config file, run the following:
 
