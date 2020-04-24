@@ -14,7 +14,7 @@ Or add package to your composer.json file , and run `composer install`.
 To publish the config file, run the following:
 
 ```bash
-$ php artisan vendor:publish --provider="Afbora\IyzipayLaravel\IyzipayLaravelServiceProvider"
+php artisan vendor:publish --provider="Afbora\IyzipayLaravel\IyzipayLaravelServiceProvider"
 ```
 
 You should modify `config/iyzipay.php` file and map your billable model. Think billable model as your customers. This is initially mapped to your `App/User` model, but you may change this to `App/Organization` model.
@@ -36,5 +36,5 @@ IYZIPAY_SECRET_KEY=YOUR_SECRET_KEY_HERE
 At last, you must migrate package tables to your project.
 
 ```bash
-$ php artisan migrate
+php artisan migrate
 ```
